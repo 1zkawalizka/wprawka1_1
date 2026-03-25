@@ -1,0 +1,13 @@
+# Visual Studio temporary files
+.vs/
+bin/
+obj/
+
+# SQLite / SQL local DB files (opcjonalnie)
+*.db
+*.mdf
+*.ldf
+
+# User-specific files
+*.user
+*.suo
